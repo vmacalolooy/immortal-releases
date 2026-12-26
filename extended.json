@@ -1,10 +1,14 @@
 {
   "kind": "immortal-extended",
-  "at": "2026-12-26T06:52:20.573Z",
+  "at": "2026-12-26T07:17:55.608Z",
   "ends": [
     [
       "64363b2a93dc9809f55266b1dd58d13bb974e8f7307a8c8c805bd1428d066fec",
       "2027-02-20"
+    ],
+    [
+      "7f33a42aed1035fa18d993b8f7c49372feb5911445d2f0f3f1278cfd0890d583",
+      "2027-01-23"
     ],
     [
       "9b2379b82f11570461bc8ef46eb21b612ad587a91f315db228f5387612ca18f3",
@@ -27,5 +31,5 @@
       "2027-02-07"
     ]
   ],
-  "sig": "d3bD9c+Kb1AzMV7KemgsS3bzFVqRDqZP26HtSe1AM6MeHC9+LtnUxay07MtNbZ86Uf+jeTNWcNwcNdbdn+J+AQ=="
+  "sig": "hrpUX63o5mjtLH2zteksR4pshUjmR3Tbz0mcaY+XOOwLRydDshZKj81Z0b86YzQujSqXgTDi1qH1GADAzLtoAQ=="
 }
